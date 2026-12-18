@@ -1,5 +1,5 @@
 const config = {
-  ctaUrl: "https://t.me/+gP8p0cLX9DwyYjg1",
+  ctaUrl: "https://t.me/+zaNi22P1SmEzZDll",
   logoUrl: "/image.png",
 };
 
